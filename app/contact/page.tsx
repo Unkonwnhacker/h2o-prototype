@@ -1,0 +1,2 @@
+import { StandardPage } from '@/components/page-sections';
+export const metadata={title:'Contact'};export default function Page(){return <StandardPage eyebrow="Contact" title="Talk to an EBS engineer." copy="Phone, email, WhatsApp, LinkedIn, office address, Google Maps placeholder, contact form, and business hours are structured for enterprise inquiries." items={['Phone & WhatsApp','Email','LinkedIn','Office Address','Google Maps','Business Hours']}/>}

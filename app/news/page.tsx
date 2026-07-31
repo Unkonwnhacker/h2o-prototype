@@ -1,0 +1,2 @@
+import { StandardPage } from '@/components/page-sections';
+export const metadata={title:'News & Insights'};export default function Page(){return <StandardPage eyebrow="News & Insights" title="Industrial engineering perspectives." copy="A future-ready publishing area for technical articles, market insights, project updates, and thought leadership managed through Sanity CMS." items={['Technical Insights','Project Notes','Vendor Updates','Industry Trends','Knowledge Base','SEO-ready News']}/>}

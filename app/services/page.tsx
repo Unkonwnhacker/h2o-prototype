@@ -1,0 +1,2 @@
+import { StandardPage } from '@/components/page-sections';import { services } from '@/lib/data';
+export const metadata={title:'Services'};export default function Page(){return <StandardPage eyebrow="Services" title="Engineering services across the industrial project lifecycle." copy="From early consultation to commissioning and spares, EBS helps clients reduce technical risk and move projects forward." items={services.map(s=>s.title)}/>}

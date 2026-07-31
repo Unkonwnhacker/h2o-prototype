@@ -1,0 +1,2 @@
+import { PageHero } from '@/components/page-sections';import QuoteForm from './quote-form';
+export const metadata={title:'Request a Quote'};export default function Page(){return <main><PageHero eyebrow="Request Quote" title="Share your project requirements with EBS engineers." copy="Submit application details, product requirements, and attachments for a professional technical review."/><section className="bg-mist px-6 py-24"><QuoteForm/></section></main>}
