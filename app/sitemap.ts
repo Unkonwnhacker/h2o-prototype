@@ -1,0 +1,2 @@
+import { industries, productCategories, services } from '@/lib/data';
+export default function sitemap(){const base='https://ebs.example.com';return ['','/about','/products','/services','/industries','/request-quote','/news','/contact',...productCategories.map(p=>`/products/${p.slug}`),...services.map(s=>`/services/${s.slug}`),...industries.map(i=>`/industries/${i.slug}`)].map(url=>({url:base+url,lastModified:new Date()}))}

@@ -1,0 +1,2 @@
+import { notFound } from 'next/navigation';import { services } from '@/lib/data';import { StandardPage } from '@/components/page-sections';
+export function generateStaticParams(){return services.map(({slug})=>({slug}))}export default function Page({params}:{params:{slug:string}}){const s=services.find(x=>x.slug===params.slug);if(!s)notFound();return <StandardPage eyebrow="Service" title={s.title} copy={s.description} items={['Overview','Why it matters','Benefits','Typical workflow','Industries served','Call to action']}/>}
